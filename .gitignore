@@ -1,0 +1,25 @@
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Arduino build output
+build/
+*.elf
+*.hex
+*.eep
+*.bin
+*.map
+
+# Python and Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local credentials and redundant exports
+.env
+.env.*
+/Ultrasonic_EKF_24_101.zip
+/Ultrasonic_EKF_Colab (1).ipynb
